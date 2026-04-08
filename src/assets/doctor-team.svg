@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Doctors illustration">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" rx="24" fill="url(#g)"/>
+  <circle cx="155" cy="108" r="34" fill="#ffffff"/>
+  <rect x="118" y="150" width="74" height="98" rx="20" fill="#ffffff"/>
+  <rect x="130" y="168" width="50" height="10" rx="5" fill="#93c5fd"/>
+  <circle cx="320" cy="92" r="40" fill="#ffffff"/>
+  <rect x="274" y="146" width="92" height="116" rx="24" fill="#ffffff"/>
+  <rect x="292" y="170" width="56" height="11" rx="5.5" fill="#60a5fa"/>
+  <circle cx="486" cy="114" r="33" fill="#ffffff"/>
+  <rect x="450" y="152" width="72" height="92" rx="18" fill="#ffffff"/>
+  <path d="M315 214h10v24h-10z" fill="#2563eb"/>
+  <path d="M303 226h34v10h-34z" fill="#2563eb"/>
+</svg>
