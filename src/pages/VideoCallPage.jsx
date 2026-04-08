@@ -9,7 +9,7 @@ import Loader from '../components/Loader';
 import VideoCallUI from '../components/VideoCallUI';
 import { useAuth } from '../context/AuthContext';
 
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'https://medical-bridge-backend.onrender.com';
 
 const rtcConfig = {
   iceServers: [{ urls: 'stun:stun.l.google.com:19302' }]

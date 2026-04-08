@@ -11,7 +11,7 @@ import AppShell from '../components/AppShell';
 import Loader from '../components/Loader';
 import { useAuth } from '../context/AuthContext';
 
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'https://medical-bridge-backend.onrender.com';
 
 const ChatPage = () => {
   const navigate = useNavigate();

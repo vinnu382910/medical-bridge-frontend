@@ -19,29 +19,29 @@ const AppShell = ({ title, children }) => {
 
   return (
     <div className="app-shell position-relative">
-      <nav className="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+      <nav className="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm app-navbar">
         <div className="container">
           <Link className="navbar-brand fw-semibold" to={getHomeByRole(user?.role)}>
             Medi Bridge
           </Link>
-          <div className="d-flex align-items-center gap-2 text-white flex-wrap justify-content-end">
-            <span className="small text-white-50 me-2">{user?.name}</span>
+          <div className="d-flex align-items-center gap-2 text-white flex-wrap justify-content-end app-nav-actions">
+            <span className="small text-white-50 me-2 app-user-label">{user?.name}</span>
             {user?.role === 'patient' && (
-              <Link className="btn btn-sm btn-light" to="/book">
+              <Link className="btn btn-sm btn-light app-nav-btn" to="/book">
                 Book
               </Link>
             )}
             {user?.role === 'admin' && (
-              <Link className="btn btn-sm btn-light" to="/admin">
+              <Link className="btn btn-sm btn-light app-nav-btn" to="/admin">
                 Admin
               </Link>
             )}
             {['doctor', 'patient'].includes(user?.role) && (
-              <Link className="btn btn-sm btn-outline-light" to="/chat">
+              <Link className="btn btn-sm btn-outline-light app-nav-btn" to="/chat">
                 Chats
               </Link>
             )}
-            <button className="btn btn-sm btn-outline-light" onClick={onLogout}>
+            <button className="btn btn-sm btn-outline-light app-nav-btn" onClick={onLogout}>
               Logout
             </button>
           </div>
